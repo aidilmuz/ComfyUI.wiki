@@ -1,6 +1,6 @@
 This project showcases the generation of Naga Tasik Chini images using ComfyUI. The generated images are then edited into a video using CapCut.
 
-## Workflow ## 
+# Workflow # 
 ### Generating Images 
 
 * Steps: [20]
