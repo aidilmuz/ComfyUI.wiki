@@ -10,7 +10,7 @@ This project showcases the generation of Naga Tasik Chini images using ComfyUI. 
 
 ## Improvements
 
-* Experimented with two different LoRas (Pokemon Style and Chinese Dragon Style)
+* Experimented with two different LoRas ([Pokemon Style](https://civitai.com/models/5115/pokemon-lora-ken-sugimori-style-for-fakemon-and-characters)   and also [Chinese Dragon Style](https://civitai.com/models/225915/chinese-dragon-lora))
  * I used Pokemon Style to have a cartoony feel to my images and for the Chinese Dragon style is to have a old and majestic feel.
 * I used an advanced KSampler to control sampling steps, method, and seed for consistent results
 
