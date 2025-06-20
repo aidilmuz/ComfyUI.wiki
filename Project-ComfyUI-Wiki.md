@@ -1,0 +1,32 @@
+This project showcases the generation of Naga Tasik Chini images using ComfyUI. The generated images are then edited into a video using CapCut.
+
+## Workflow ## 
+### Generating Images 
+
+* Steps: [20]
+* Seed: [Random]
+* Sampling Method: [Karras]
+* Used the default workflow but added some improvements.
+
+## Improvements
+
+* Experimented with two different LoRas (Pokemon Style and Chinese Dragon Style)
+ * I used Pokemon Style to have a cartoony feel to my images and for the Chinese Dragon style is to have a old and majestic feel.
+* I used an advanced KSampler to control sampling steps, method, and seed for consistent results
+
+## Video Editing With Capcut
+
+* Import the generated images into CapCut.
+
+* Arrange images to create a smooth slideshow or animated sequence.
+
+* Add transitions, music, text, or other effects to enhance storytelling.
+
+* Export the final video to share or upload.
+
+## Example Prompt
+
+* [yellow dragon, lake, mountains, majestic]
+* [yellow dragon, lake, mountains, pokemon artstyle]
+
+
